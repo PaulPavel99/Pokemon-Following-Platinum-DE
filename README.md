@@ -1,4 +1,3 @@
-# Pokemon-Following-Platinum-DE
 # Pokémon Following Platinum – Deutsche Übersetzung
 
 Deutsche Übersetzung von **Pokémon Following Platinum v1.1.2**.
